@@ -5,13 +5,14 @@ Computer Science graduate (2024) from Bengaluru, building Linux and networking s
 ## Tools
 
 **Operating systems:**
-![Linux](https://img.shields.io/badge/Linux-222222?style=flat-square&logo=linux&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
 
 **Networking:**
 ![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
 
 **Cloud:**
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
+![EC2](https://img.shields.io/badge/AWS_EC2-232F3E?style=flat-square)
+![S3](https://img.shields.io/badge/AWS_S3-232F3E?style=flat-square)
 
 **Languages:**
 ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
