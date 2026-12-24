@@ -1,16 +1,27 @@
-## Hi there 👋
+# Nishan S M
 
-<!--
-**nishansm/nishansm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science graduate (2024) from Bengaluru, building Linux and networking skills and working towards cloud engineering.
 
-Here are some ideas to get you started:
+## Tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Operating systems:**
+![Linux](https://img.shields.io/badge/Linux-222222?style=flat-square&logo=linux&logoColor=white)
+
+**Networking:**
+![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
+
+**Cloud:**
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
+
+**Languages:**
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
+
+## Currently learning
+
+- Linux administration
+- Networking fundamentals
+- AWS Cloud Practitioner topics
+
+## Open to
+
+Network Engineer, Linux and Cloud Support roles.
